@@ -1,0 +1,157 @@
+/* ============================================================
+   PARTICIPANT INSIGHTS — EMERALD ALIGNMENT
+   Matching the moderator/enterprise theme.
+   ============================================================ */
+
+.participant-insights-page {
+    /* Removed blue radial gradient */
+    background: var(--p-bg-surface, #101419);
+    min-height: 100vh;
+    padding: 3rem 2rem;
+    color: #e5e7eb;
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* Local Variables for Emerald Theme */
+.participant-insights-page {
+    --p-accent-primary: #2ecc71;
+    /* Emerald */
+    --p-bg-surface: #101419;
+    --p-bg-panel: #151921;
+    --p-text-main: #e5e7eb;
+    --p-text-muted: #9ca3af;
+    --p-border-soft: rgba(255, 255, 255, 0.06);
+    --p-accent-soft: rgba(46, 204, 113, 0.1);
+}
+
+.p-insights-box {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.p-insights-header {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.p-insights-header h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    /* Removed blue gradient text, kept clean white/light gray */
+    color: var(--p-text-main);
+}
+
+.p-insights-header .sub {
+    color: var(--p-text-muted);
+    font-size: 1rem;
+}
+
+/* EXPORT CONTROLS */
+.p-action-row {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.p-export-btn {
+    background: var(--p-bg-panel);
+    border: 1px solid var(--p-border-soft);
+    color: var(--p-text-muted);
+    padding: 0.6rem 1.2rem;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.p-export-btn:hover:not(:disabled) {
+    border-color: var(--p-accent-primary);
+    color: var(--p-accent-primary);
+    background: var(--p-accent-soft);
+}
+
+.p-export-btn:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+/* SECTIONS */
+.p-insight-section {
+    background: var(--p-bg-panel);
+    border: 1px solid var(--p-border-soft);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s;
+}
+
+.p-insight-section:hover {
+    border-color: var(--p-border-strong, rgba(255, 255, 255, 0.1));
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.p-insight-section h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--p-accent-primary);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.p-insight-section p {
+    line-height: 1.6;
+    color: var(--p-text-main);
+    font-size: 0.95rem;
+}
+
+.p-insight-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.p-insight-section li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+    color: var(--p-text-main);
+}
+
+.p-insight-section li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--p-accent-primary);
+    font-weight: bold;
+}
+
+/* EMPTY STATES */
+.p-empty-text {
+    text-align: center;
+    color: var(--p-text-muted);
+    margin-top: 4rem;
+    font-style: italic;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

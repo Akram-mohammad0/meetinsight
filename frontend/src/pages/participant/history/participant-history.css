@@ -1,0 +1,228 @@
+/* ============================================================
+   PARTICIPANT HISTORY — EMERALD ALIGNMENT
+   Matching the moderator/enterprise theme.
+   ============================================================ */
+
+.participant-history-page {
+    /* Removed blue radial gradient. Now uses standard deep background. */
+    background: var(--bg-surface, #101419);
+    min-height: 100vh;
+    padding: 3rem 2rem;
+    color: #e5e7eb;
+    /* var(--text-main) */
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* Re-map variables for this scope if not globally inherited */
+.participant-history-page {
+    --p-accent-primary: #2ecc71;
+    /* Emerald */
+    --p-bg-surface: #101419;
+    --p-bg-panel: #151921;
+    --p-text-main: #e5e7eb;
+    --p-text-muted: #9ca3af;
+    --p-border-soft: rgba(255, 255, 255, 0.06);
+    --p-accent-soft: rgba(46, 204, 113, 0.1);
+}
+
+.participant-history-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+.history-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.header-title {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: var(--p-text-main);
+}
+
+.header-subtitle {
+    color: var(--p-text-muted);
+}
+
+/* SEARCH */
+.p-search-wrapper {
+    background: var(--p-bg-panel);
+    border: 1px solid var(--p-border-soft);
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    width: 300px;
+    transition: all 0.2s;
+}
+
+.p-search-wrapper:focus-within {
+    border-color: var(--p-accent-primary);
+    box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.2);
+}
+
+.search-icon {
+    color: var(--p-text-muted);
+    margin-right: 0.8rem;
+}
+
+.p-search-wrapper input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--p-text-main);
+    width: 100%;
+}
+
+/* STATS */
+.history-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-card {
+    background: var(--p-bg-panel);
+    border: 1px solid var(--p-border-soft);
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--p-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.p-stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--p-accent-primary);
+}
+
+/* GRID */
+.session-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.p-session-card {
+    background: var(--p-bg-panel);
+    border: 1px solid var(--p-border-soft);
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    transition: all 0.2s;
+}
+
+.p-session-card:hover {
+    border-color: var(--p-accent-primary);
+    transform: translateY(-2px);
+}
+
+.card-top {
+    display: flex;
+    gap: 1rem;
+}
+
+.session-icon {
+    background: var(--p-accent-soft);
+    color: var(--p-accent-primary);
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.session-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0 0 0.3rem 0;
+    color: var(--p-text-main);
+}
+
+.session-meta {
+    font-size: 0.85rem;
+    color: var(--p-text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.status-badge.ended {
+    background: rgba(46, 204, 113, 0.15);
+    color: #2ecc71;
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    margin-left: auto;
+    align-self: flex-start;
+    border: 1px solid rgba(46, 204, 113, 0.25);
+}
+
+/* BUTTONS */
+.p-action-btn.primary {
+    width: 100%;
+    background: var(--p-accent-primary);
+    color: #0b0f14;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+}
+
+.p-action-btn.primary:hover {
+    background: #36d980;
+    /* Brighter emerald */
+}
+
+/* EMPTY STATE */
+.empty-state-v2 {
+    text-align: center;
+    padding: 4rem 1rem;
+    color: var(--p-text-muted);
+}
+
+.empty-icon-circle {
+    background: var(--p-bg-panel);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    color: var(--p-accent-primary);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

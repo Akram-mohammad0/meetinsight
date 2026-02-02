@@ -1,0 +1,192 @@
+/* ============================================================
+   PARTICIPANT EXPORTS — EMERALD ALIGNMENT
+   Matching the moderator/enterprise theme.
+   ============================================================ */
+
+.participant-exports-page {
+    /* Removed blue radial gradient */
+    background: var(--p-bg-surface, #101419);
+    min-height: 100vh;
+    padding: 3rem 2rem;
+    color: #e5e7eb;
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* Local Variables for Emerald Theme */
+.participant-exports-page {
+    --p-accent-primary: #2ecc71;
+    /* Emerald */
+    --p-bg-surface: #101419;
+    --p-bg-panel: #151921;
+    --p-bg-card: #141a21;
+    --p-text-main: #e5e7eb;
+    --p-text-muted: #9ca3af;
+    --p-text-faint: rgba(229, 231, 235, 0.45);
+    --p-border-soft: rgba(255, 255, 255, 0.06);
+    --p-border-strong: rgba(255, 255, 255, 0.12);
+    --p-accent-soft: rgba(46, 204, 113, 0.1);
+    --p-accent-hover: #36d980;
+}
+
+.p-exports-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.p-exports-header {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.p-exports-header h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    /* Removed blue gradient text */
+    color: var(--p-text-main);
+}
+
+.p-exports-header p {
+    color: var(--p-text-muted);
+}
+
+/* MEETING SELECTOR */
+.p-meeting-select-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-bottom: 3rem;
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+/* Custom scrollbar */
+.p-meeting-select-grid::-webkit-scrollbar {
+    width: 6px;
+}
+
+.p-meeting-select-grid::-webkit-scrollbar-thumb {
+    background: var(--p-border-strong);
+    border-radius: 3px;
+}
+
+.p-meeting-card {
+    background: var(--p-bg-panel);
+    border: 1px solid var(--p-border-soft);
+    border-radius: 12px;
+    padding: 1.2rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: left;
+}
+
+.p-meeting-card:hover {
+    background: var(--p-accent-soft);
+    border-color: var(--p-accent-primary);
+}
+
+.p-meeting-card.active {
+    background: rgba(46, 204, 113, 0.15);
+    border-color: var(--p-accent-primary);
+    box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.2);
+}
+
+.p-meeting-card h3 {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+    color: #fff;
+}
+
+.p-meeting-card span {
+    font-size: 0.8rem;
+    color: var(--p-text-muted);
+}
+
+/* EXPORT OPTIONS */
+.p-export-options {
+    background: var(--p-bg-card);
+    border: 1px solid var(--p-border-soft);
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.p-export-title {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: var(--p-text-faint);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.p-export-cards {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.p-format-btn {
+    background: var(--p-bg-panel);
+    border: 1px solid var(--p-border-soft);
+    border-radius: 14px;
+    padding: 1.5rem;
+    width: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--p-text-main);
+}
+
+.p-format-btn:hover:not(:disabled) {
+    border-color: var(--p-accent-primary);
+    transform: translateY(-2px);
+    background: var(--p-accent-soft);
+}
+
+.p-format-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.p-format-btn svg {
+    font-size: 1.8rem;
+    color: var(--p-accent-hover);
+}
+
+.p-status-message {
+    margin-top: 2rem;
+    color: var(--p-accent-primary);
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    animation: pulse 2s infinite;
+}
+
+.p-empty-state {
+    text-align: center;
+    color: var(--p-text-faint);
+    padding: 2rem;
+    border: 1px dashed var(--p-border-soft);
+    border-radius: 12px;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.6;
+    }
+}
